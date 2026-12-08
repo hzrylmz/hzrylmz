@@ -1,6 +1,6 @@
 # Hi 👋, I'm Hızır Yılmaz
 
-### AI Evaluation & Quality Engineer | Quality Engineering | Test Automation
+### AL/ML Evaluation Engineer | Quality Engineering | Test Automation
 
 I'm a Quality Engineer transitioning into AI/ML Quality Engineering, focusing on building reliable, measurable, and scalable evaluation systems for AI-powered applications. With a background in test automation and software quality engineering, I'm expanding my expertise into machine learning evaluation, LLM evaluation, and agentic AI systems.
 
