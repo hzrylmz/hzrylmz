@@ -18,20 +18,20 @@ With a background in test automation and software quality engineering, I'm expan
 
 **AI / ML / Evaluation**
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,pytorch](https://skillicons.dev/icons?i=python,pytorch)" height="40" alt="Python and PyTorch"/> \</p>
+<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,pytorch](https://skillicons.dev/icons?i=python,pytorch)" height="40" alt="Python and PyTorch"/> </p>
 
 **Test Automation & Quality Engineering**
 
-\<p align="left">
+<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=playwright,cypress,selenium,appium](https://skillicons.dev/icons?i=playwright,cypress,selenium,appium)" height="40" alt="Test Automation"/>
-&#x20; \<img src="[https://skillicons.dev/icons?i=locust](https://skillicons.dev/icons?i=locust)" height="40" alt="Locust"/>
-\</p>
+&#x20; <img src="[https://skillicons.dev/icons?i=locust](https://skillicons.dev/icons?i=locust)" height="40" alt="Locust"/>
+</p>
 
 **Development & Infrastructure**
 
-\<p align="left">
+<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=javascript,typescript,java,nodejs,git,docker,azure,jenkins](https://skillicons.dev/icons?i=javascript,typescript,java,nodejs,git,docker,azure,jenkins)" height="40" alt="Development and Infrastructure Tools"/>
-\</p>
+</p>
 
 ### 🚀 Currently Exploring
 
@@ -53,11 +53,11 @@ Test Automation, Quality Engineering, AI Evaluation, and Software Testing.
 
 ### ☕ Support Me
 
-\<p align="left">
-&#x20; \<a href="[https://www.buymeacoffee.com/hzrylmz](https://www.buymeacoffee.com/hzrylmz)" target="\_blank">
-&#x20;   \<img src="[https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)" alt="Buy Me A Coffee" height="50" width="210"/>
-&#x20; \</a>
-\</p>
+<p align="left">
+&#x20; <a href="[https://www.buymeacoffee.com/hzrylmz](https://www.buymeacoffee.com/hzrylmz)" target="\_blank">
+&#x20;   <img src="[https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)" alt="Buy Me A Coffee" height="50" width="210"/>
+&#x20; </a>
+</p>
 
 ---
 
