@@ -15,13 +15,13 @@ I'm a Quality Engineer transitioning into AI/ML Quality Engineering, focusing on
 
 **AI / ML / Evaluation**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,pytorch" height="40" alt="Python and PyTorch"/>
+  <img src="https://skillicons.dev" height="40" alt="Python and PyTorch"/>
 </p>
 
 **Test Automation & Quality Engineering**
 <p align="left">
   <img src="https://skillicons.dev" height="40" alt="Cypress and Selenium"/>
-  <br/>
+  <br/><br/>
   <img src="https://shields.io" height="28" alt="Playwright"/>
   <img src="https://shields.io" height="28" alt="Appium"/>
   <img src="https://shields.io" height="28" alt="Locust"/>
@@ -29,7 +29,7 @@ I'm a Quality Engineer transitioning into AI/ML Quality Engineering, focusing on
 
 **Development & Infrastructure**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,java,nodejs,git,docker,azure,jenkins" height="40" alt="Development and Infrastructure Tools"/>
+  <img src="https://skillicons.dev" height="40" alt="Development and Infrastructure Tools"/>
 </p>
 
 ### 🚀 Currently Exploring
@@ -45,12 +45,12 @@ Test Automation, Quality Engineering, AI Evaluation, and Software Testing.
 
 ### 📫 Connect with Me
 - Email: [**hiziryilmaz00@gmail.com**](mailto:hiziryilmaz00@gmail.com)
-- LinkedIn: [linkedin.com/in/hiziryilmaz](https://linkedin.com/in/hiziryilmaz)
+- LinkedIn: [https://linkedin.com](https://linkedin.com)
 
 ### ☕ Support Me
 <p align="left">
-  <a href="https://www.buymeacoffee.com/hzrylmz" target="_blank">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50" width="210"/>
+  <a href="https://buymeacoffee.com" target="_blank">
+    <img src="https://buymeacoffee.com" alt="Buy Me A Coffee" height="50" width="210"/>
   </a>
 </p>
 
