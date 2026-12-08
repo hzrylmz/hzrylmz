@@ -21,11 +21,9 @@ I'm a Quality Engineer transitioning into AI/ML Quality Engineering, focusing on
 **Test Automation & Quality Engineering**
 <p align="left">
   <img src="https://skillicons.dev" height="40" alt="Cypress and Selenium"/>
-  <br/><br/>
-  <img src="https://shields.io" height="28" alt="Playwright"/>
-  <img src="https://shields.io" height="28" alt="Appium"/>
-  <img src="https://shields.io" height="28" alt="Locust"/>
 </p>
+
+Playwright • Appium • Locust
 
 **Development & Infrastructure**
 <p align="left">
