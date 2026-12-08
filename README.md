@@ -18,15 +18,20 @@ With a background in test automation and software quality engineering, I'm expan
 
 **AI / ML / Evaluation**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="40" alt="Python"/>   \<img src="[https://skillicons.dev/icons?i=pytorch](https://skillicons.dev/icons?i=pytorch)" height="40" alt="PyTorch"/>   \<img src="[https://skillicons.dev/icons?i=ollama](https://skillicons.dev/icons?i=ollama)" height="40" alt="Ollama"/> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,pytorch](https://skillicons.dev/icons?i=python,pytorch)" height="40" alt="Python and PyTorch"/> \</p>
 
 **Test Automation & Quality Engineering**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=playwright,cypress,selenium,appium](https://skillicons.dev/icons?i=playwright,cypress,selenium,appium)" height="40" alt="Test Automation"/>   \<img src="[https://skillicons.dev/icons?i=locust,k6](https://skillicons.dev/icons?i=locust,k6)" height="40" alt="Performance Testing"/> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=playwright,cypress,selenium,appium](https://skillicons.dev/icons?i=playwright,cypress,selenium,appium)" height="40" alt="Test Automation"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=locust](https://skillicons.dev/icons?i=locust)" height="40" alt="Locust"/>
+\</p>
 
 **Development & Infrastructure**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=javascript,typescript,java,nodejs](https://skillicons.dev/icons?i=javascript,typescript,java,nodejs)" height="40" alt="Programming Languages"/>   \<img src="[https://skillicons.dev/icons?i=git,docker,azure,githubactions](https://skillicons.dev/icons?i=git,docker,azure,githubactions)" height="40" alt="Development Tools"/> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=javascript,typescript,java,nodejs,git,docker,azure,jenkins](https://skillicons.dev/icons?i=javascript,typescript,java,nodejs,git,docker,azure,jenkins)" height="40" alt="Development and Infrastructure Tools"/>
+\</p>
 
 ### 🚀 Currently Exploring
 
@@ -48,9 +53,11 @@ Test Automation, Quality Engineering, AI Evaluation, and Software Testing.
 
 ### ☕ Support Me
 
-\<a href="[https://www.buymeacoffee.com/hzrylmz](https://www.buymeacoffee.com/hzrylmz)">
-&#x20; \<img src="[https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)" alt="Buy Me A Coffee" height="50" width="210">
-\</a>
+\<p align="left">
+&#x20; \<a href="[https://www.buymeacoffee.com/hzrylmz](https://www.buymeacoffee.com/hzrylmz)" target="\_blank">
+&#x20;   \<img src="[https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)" alt="Buy Me A Coffee" height="50" width="210"/>
+&#x20; \</a>
+\</p>
 
 ---
 
