@@ -24,7 +24,7 @@ Selenium • Cypress •  Playwright • Appium • Locust
 
 **Development & Infrastructure**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,java,nodejs,git,docker,azure,jenkins" height="40" alt="Development and Infrastructure Tools"/>
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,java,swift,git,docker,azure,jenkins" height="40" alt="Development and Infrastructure Tools"/>
 </p>
 
 ### 🚀 Currently Exploring
